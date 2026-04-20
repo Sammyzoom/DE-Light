@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400&amp;family=Manrope:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "outline": "#767870",
+                    "on-secondary-container": "#656464",
+                    "on-primary-container": "#f9ffec",
+                    "on-primary-fixed-variant": "#42493a",
+                    "on-error-container": "#93000a",
+                    "secondary": "#5f5e5e",
+                    "primary-container": "#6f7766",
+                    "on-primary-fixed": "#171e11",
+                    "surface-variant": "#e3e2e0",
+                    "on-secondary-fixed": "#1b1c1c",
+                    "surface-bright": "#faf9f7",
+                    "primary": "#575e4e",
+                    "on-tertiary": "#ffffff",
+                    "surface-container-lowest": "#ffffff",
+                    "error": "#ba1a1a",
+                    "surface-dim": "#dadad8",
+                    "surface-container-high": "#e9e8e6",
+                    "on-error": "#ffffff",
+                    "background": "#faf9f7",
+                    "surface-container-low": "#f4f3f1",
+                    "on-tertiary-fixed": "#25171e",
+                    "on-secondary-fixed-variant": "#474747",
+                    "secondary-fixed": "#e4e2e1",
+                    "surface-tint": "#596151",
+                    "on-tertiary-fixed-variant": "#53424a",
+                    "error-container": "#ffdad6",
+                    "surface": "#faf9f7",
+                    "on-tertiary-container": "#fffbff",
+                    "primary-fixed-dim": "#c1c9b5",
+                    "outline-variant": "#c6c7be",
+                    "inverse-on-surface": "#f1f1ef",
+                    "tertiary-container": "#836f78",
+                    "surface-container": "#efeeec"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Noto Serif"],
+                    "body": ["Manrope"],
+                    "label": ["Manrope"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Manrope', sans-serif; background-color: #faf9f7; color: #1a1c1b; -webkit-font-smoothing: antialiased; }
+        .font-serif { font-family: 'Noto Serif', serif; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24; }
+        .glass-nav { backdrop-filter: blur(40px); }
+        /* Atmospheric shadows */
+        .shadow-atmospheric { box-shadow: 0 12px 40px rgba(26, 28, 27, 0.05); }
+    </style>
+</head>
+<body class="bg-surface text-on-surface">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-[#faf9f7]/80 dark:bg-[#1a1c1b]/80 backdrop-blur-xl">
+<nav class="flex justify-between items-center px-12 py-6 w-full max-w-screen-2xl mx-auto">
+<div class="text-2xl font-serif italic text-[#575e4e] dark:text-[#838B79]">100% Custom code</div>
+<div class="hidden md:flex items-center space-x-12">
+<a class="font-serif tracking-tight text-lg text-[#575e4e]/60 hover:text-[#575e4e] transition-opacity duration-300" href="#">Collections</a>
+<a class="font-serif tracking-tight text-lg text-[#575e4e]/60 hover:text-[#575e4e] transition-opacity duration-300" href="#">Atelier</a>
+<a class="font-serif tracking-tight text-lg text-[#575e4e]/60 hover:text-[#575e4e] transition-opacity duration-300" href="#">Contract</a>
+<a class="font-serif tracking-tight text-lg text-[#575e4e]/60 hover:text-[#575e4e] transition-opacity duration-300" href="#">Sustainability</a>
+</div>
+<div class="flex items-center space-x-6 text-[#575e4e]">
+<button class="hover:opacity-80 transition-opacity duration-300">
+<span class="material-symbols-outlined" data-icon="shopping_bag">shopping_bag</span>
+</button>
+<button class="hover:opacity-80 transition-opacity duration-300">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+</div>
+</nav>
+</header>
+<main class="pt-40 pb-20">
+<!-- Editorial Header Section -->
+<section class="max-w-screen-xl mx-auto px-12 mb-24 text-center">
+<div class="inline-block mb-6 px-4 py-1.5 bg-surface-container text-on-surface-variant font-label tracking-[0.15em] uppercase text-[10px] rounded-full border border-outline-variant/10">
+                Built With HTML, CSS, JS
+            </div>
+<h1 class="font-headline text-6xl md:text-8xl tracking-tight leading-[1.1] text-primary mb-8 max-w-5xl mx-auto">
+                De-Light Digital Experience
+            </h1>
+<p class="font-body text-lg text-on-surface-variant max-w-2xl mx-auto leading-relaxed">
+                A study in technical precision and editorial grace. We’ve reimagined the lighting shopping journey through a lens of quiet luxury and seamless responsiveness.
+            </p>
+</section>
+<!-- Device Showcase Section (Asymmetric Layering) -->
+<section class="relative max-w-screen-2xl mx-auto px-12 mb-40">
+<div class="relative flex flex-col md:flex-row items-center justify-center">
+<!-- Desktop Mockup -->
+<div class="relative z-10 w-full md:w-[75%] bg-surface-container-highest p-2 rounded-xl shadow-atmospheric border border-outline-variant/20">
+<div class="rounded-lg overflow-hidden bg-white aspect-video relative">
+<img class="w-full h-full object-cover" data-alt="Modern minimalist lighting website homepage displayed on a large desktop monitor with clean layout and soft typography" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCztia83p71gozEINdoi2ZDrSC5HysOyhXExu7ip79HXncYUbnjvLTSYvN0jGx-K0pGWYUOJgu9Gz87TkABvfFGLOj4PfCjpQbjAXdrFgl_4sIGglXnu1UQSryGD7_KkENDhpGnYUHLjRg42hvGDUk73govJ3TxU5E-deOTrNYShJHPmkoS9X6fxnMwelsq2t1RWSS0alY2deBHZ_76QBG21yME-kwPNEI6pe2dy0o1GMdF-2CD86DveRoAmmo6_mjmyY3m2v4Zd_GJ"/>
+<div class="absolute inset-0 bg-primary/5 pointer-events-none"></div>
+</div>
+</div>
+<!-- Tablet Mockup (Overlapping) -->
+<div class="mt-[-10%] md:mt-0 md:absolute md:right-[5%] md:bottom-[-15%] z-20 w-1/2 md:w-[300px] bg-surface-container-highest p-1.5 rounded-xl shadow-atmospheric border border-outline-variant/30">
+<div class="rounded-lg overflow-hidden bg-white aspect-[3/4] relative">
+<img class="w-full h-full object-cover" data-alt="Smartphone screen showing a vertically optimized lighting catalog with high-end product photography and elegant serif headers" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBQYkU5poQi-8A-f5AXzts6ZzHRUF3oXLQYzj2SeK458GDJuNuZ0Fh_iWqhf3pD3LuNGd08XL3tW6xkBqXQlQYYl3q3MnA8XwcoDtX1_8Oo0wdG7n3pgO4xGhwbfepOWVfdJq5-W5EPxmg5yygJyWX1cruDlXrdqWGfKcb0-mRQhgexBqCei9RU-hpz6Wnr9FIYbKIKkFIcE_by5eHlE0pK0rGQAEDGWR3lNh8aucHktM9411_LniubJiassk8bUh9UAuhkemFjbmEy"/>
+<div class="absolute inset-0 bg-primary/5 pointer-events-none"></div>
+</div>
+</div>
+</div>
+<!-- Floating Sophisticated Tag -->
+<div class="absolute left-12 bottom-[-80px] hidden lg:block">
+<div class="flex items-center gap-4 py-3 px-6 bg-surface-container-low border border-outline-variant/10 rounded-lg">
+<span class="w-8 h-[1px] bg-primary"></span>
+<span class="font-label text-[11px] tracking-[0.2em] uppercase text-primary font-bold">Built with Detail</span>
+</div>
+</div>
+</section>
+<!-- Feature Grid (3 Columns) -->
+<section class="max-w-screen-xl mx-auto px-12 pt-20 border-t border-transparent">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-16 md:gap-8">
+<!-- Feature 1 -->
+<div class="space-y-6">
+<div class="w-12 h-12 flex items-center justify-center bg-surface-container-low rounded-lg text-primary">
+<span class="material-symbols-outlined" data-icon="responsive_layout">responsive_layout</span>
+</div>
+<div>
+<h3 class="font-serif text-xl text-primary mb-3">Responsive Layouts</h3>
+<p class="font-body text-sm text-on-surface-variant leading-relaxed">
+                            Fluid grids that gracefully adapt from ultra-wide monitors to handheld devices without losing editorial balance.
+                        </p>
+</div>
+</div>
+<!-- Feature 2 -->
+<div class="space-y-6">
+<div class="w-12 h-12 flex items-center justify-center bg-surface-container-low rounded-lg text-primary">
+<span class="material-symbols-outlined" data-icon="title">title</span>
+</div>
+<div>
+<h3 class="font-serif text-xl text-primary mb-3">Refined Typography</h3>
+<p class="font-body text-sm text-on-surface-variant leading-relaxed">
+                            The perfect tension between Noto Serif and Manrope, optimized for readability and aesthetic hierarchy.
+                        </p>
+</div>
+</div>
+<!-- Feature 3 -->
+<div class="space-y-6">
+<div class="w-12 h-12 flex items-center justify-center bg-surface-container-low rounded-lg text-primary">
+<span class="material-symbols-outlined" data-icon="touch_app">touch_app</span>
+</div>
+<div>
+<h3 class="font-serif text-xl text-primary mb-3">Interactive Elements</h3>
+<p class="font-body text-sm text-on-surface-variant leading-relaxed">
+                            Soft transitions and tonal shifts that provide sophisticated feedback for every user interaction.
+                        </p>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-20 px-12 bg-[#efeeec] dark:bg-[#1a1c1b]">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-end w-full max-w-screen-2xl mx-auto">
+<div class="space-y-8">
+<div class="flex gap-10">
+<a class="font-sans tracking-[0.1rem] uppercase text-[10px] text-[#575e4e]/50 hover:text-primary transition-colors duration-400" href="#">Legal Notice</a>
+<a class="font-sans tracking-[0.1rem] uppercase text-[10px] text-[#575e4e]/50 hover:text-primary transition-colors duration-400" href="#">Shipping &amp; Returns</a>
+<a class="font-sans tracking-[0.1rem] uppercase text-[10px] text-[#575e4e]/50 hover:text-primary transition-colors duration-400" href="#">Contact</a>
+<a class="font-sans tracking-[0.1rem] uppercase text-[10px] text-[#575e4e]/50 hover:text-primary transition-colors duration-400" href="#">Press</a>
+</div>
+<div class="font-sans tracking-[0.1rem] uppercase text-[10px] text-[#575e4e]">
+                    © 2024 De-Light. Crafted with intentionality.
+                </div>
+</div>
+<div class="flex md:justify-end">
+<div class="max-w-xs text-left md:text-right">
+<p class="font-serif italic text-xl text-primary mb-2">L'Atelier Lumière</p>
+<p class="font-body text-xs text-on-surface-variant leading-relaxed opacity-70">
+                        Experience the subtle interplay of shadow and light. Our showroom is open by appointment only.
+                    </p>
+</div>
+</div>
+</div>
+</footer>
+</body></html>
